@@ -30,7 +30,7 @@ function ResumeAnalyzer() {
                     onChange={handleFileChange}
                 />
 
-                {file && <p>Selected: {file.name}</p>}
+               
 
                 <button onClick={handleUpload}>Analyze Resume</button>
             </div>
