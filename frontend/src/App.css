@@ -576,6 +576,10 @@
     padding: 20px;
 }
 
+.interview-timer{
+    height: 6px;
+}
+
 /* Upload and roadmap */
 
 .upload-box {
@@ -673,5 +677,1031 @@
 
     .auth-brand {
         text-align: center;
+    }
+}
+
+
+/* =========================================================
+   AI Interview 3-Step Flow (Setup -> Live Interview -> Report)
+   ========================================================= */
+
+.interview-page {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.interview-page-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #8a8aa3;
+}
+
+.step-item span {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ece9f5;
+    color: #5b5b76;
+    font-size: 12px;
+}
+
+.step-item.active {
+    color: #6848df;
+}
+
+.step-item.active span {
+    background: #6848df;
+    color: #ffffff;
+}
+
+.step-line {
+    width: 22px;
+    height: 2px;
+    background: #e5e7eb;
+}
+
+.error-banner {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.status-text {
+    margin-top: 8px;
+    color: #15803d;
+    font-weight: 500;
+}
+
+/* Step 1: Setup Card */
+
+.setup-card {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 30px rgba(32, 32, 57, 0.04);
+}
+
+.setup-card h2 {
+    color: #202039;
+    margin-bottom: 6px;
+}
+
+.setup-subtitle {
+    color: #6c6c84;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.setup-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #3a3a54;
+    margin-bottom: 6px;
+}
+
+.input-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #d9d9e6;
+    border-radius: 10px;
+    padding: 0 12px;
+    background: #fafafe;
+}
+
+.input-with-icon svg {
+    color: #6848df;
+    flex-shrink: 0;
+}
+
+.input-with-icon input {
+    border: none !important;
+    background: transparent;
+    margin: 0 !important;
+    padding: 12px 4px !important;
+    outline: none;
+}
+
+.mode-selector {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.dashboard-content .mode-btn {
+    background: #f5f3ff;
+    color: #4b4668;
+    border: 1.5px solid #e0dcfb;
+    padding: 12px 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.dashboard-content .mode-btn.selected {
+    background: #6848df;
+    color: #ffffff;
+    border-color: #6848df;
+}
+
+.resume-dropzone {
+    border: 2px dashed #c8bdf5;
+    background: #faf8ff;
+    border-radius: 14px;
+    padding: 28px 20px;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 22px;
+    transition: 0.2s;
+    color: #6848df;
+}
+
+.resume-dropzone:hover {
+    border-color: #6848df;
+    background: #f3efff;
+}
+
+.dropzone-title {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #25243c;
+}
+
+.dropzone-hint {
+    display: block;
+    font-size: 12px;
+    color: #77758a;
+    margin-top: 4px;
+}
+
+.dashboard-content .analyze-btn {
+    margin-top: 14px;
+    background: #202039;
+    color: #ffffff;
+}
+
+.resume-analysis-card {
+    background: #f8f7ff;
+    border: 1px solid #dfd8ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.analysis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.analysis-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #16805a;
+    font-size: 16px;
+}
+
+.dashboard-content .clear-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ffffff;
+    color: #55556d;
+    border: 1px solid #ddd;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+.analysis-block {
+    margin-top: 12px;
+}
+
+.analysis-block p {
+    font-weight: 600;
+    color: #32314d;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.analysis-block ul {
+    padding-left: 18px;
+    color: #4f4e6a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dashboard-content .start-interview-btn {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 700;
+    background: #6848df;
+    border-radius: 10px;
+}
+
+.dashboard-content button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Step 2: Live Interview */
+
+.live-interview-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.live-topbar {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.live-progress-wrap {
+    flex: 1;
+    min-width: 240px;
+}
+
+.live-progress-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #32314d;
+}
+
+.live-progress-bar {
+    height: 8px;
+    background: #ece9f5;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.live-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6848df, #9378f5);
+    transition: width 0.35s ease;
+}
+
+.live-voice-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.live-voice-controls select {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 8px 12px !important;
+    font-size: 13px;
+}
+
+.dashboard-content .icon-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f3f0ff;
+    color: #5b3fd4;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dashboard-content .exit-interview-btn {
+    background: #f3f4f6;
+    color: #4b5563;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+.live-interview-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.ai-interviewer-panel {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 16px;
+    padding: 26px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.ai-avatar-circle {
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ece6ff, #d6c8ff);
+    color: #6848df;
+    display: grid;
+    place-items: center;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.ai-avatar-circle.speaking {
+    box-shadow: 0 0 0 8px rgba(104, 72, 223, 0.16);
+    transform: scale(1.03);
+}
+
+.status-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+.status-badge.speaking {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.voice-indicator.animated span {
+    animation: voicePulse 0.9s infinite ease-in-out;
+}
+
+.voice-indicator.animated span:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.voice-indicator.animated span:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.voice-indicator.animated span:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.voice-indicator.animated span:nth-child(5) {
+    animation-delay: 0.6s;
+}
+
+@keyframes voicePulse {
+    0%, 100% {
+        transform: scaleY(0.6);
+    }
+    50% {
+        transform: scaleY(1.25);
+    }
+}
+
+.subtitle-box {
+    background: #faf8ff;
+    border: 1px solid #e6e0ff;
+    border-radius: 10px;
+    padding: 12px;
+    width: 100%;
+}
+
+.subtitle-box p {
+    font-size: 13px;
+    color: #3a3758;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.timer-panel {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.timer-ring {
+    width: 110px;
+    height: 110px;
+}
+
+.timer-panel small {
+    color: #6c6c84;
+    font-size: 12px;
+}
+
+.question-answer-panel {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 16px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.intro-card {
+    text-align: center;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.intro-card p {
+    max-width: 480px;
+    color: #5b5b76;
+    line-height: 1.6;
+}
+
+.question-card {
+    background: #faf9ff;
+    border: 1px solid #e8e3ff;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.question-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #6848df;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-content .replay-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ffffff;
+    color: #5b3fd4;
+    border: 1px solid #dcd4ff;
+    padding: 6px 12px;
+    font-size: 12px;
+    text-transform: none;
+}
+
+.question-card h2 {
+    font-size: 20px;
+    line-height: 1.45;
+    color: #202039;
+}
+
+.answer-box-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.answer-box-header label {
+    font-weight: 600;
+    color: #25243c;
+    font-size: 14px;
+}
+
+.mic-hint {
+    font-size: 12px;
+    color: #77758a;
+}
+
+.answer-box-wrap textarea {
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.interim-transcript {
+    font-size: 13px;
+    color: #6848df;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+.answer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.dashboard-content .mic-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f3f0ff;
+    color: #5b3fd4;
+    border: 1.5px solid #d8ceff;
+    font-weight: 600;
+}
+
+.dashboard-content .mic-toggle-btn.active {
+    background: #ef4444;
+    color: #ffffff;
+    border-color: #ef4444;
+    box-shadow: 0 0 0 5px rgba(239, 68, 68, 0.15);
+}
+
+.dashboard-content .submit-answer-btn,
+.dashboard-content .next-question-btn,
+.dashboard-content .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #6848df;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 22px;
+}
+
+.feedback-result-card {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.feedback-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feedback-card-header h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #166534;
+}
+
+.feedback-score-badge {
+    background: #166534;
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.feedback-text {
+    color: #1e293b;
+    line-height: 1.55;
+    font-size: 15px;
+}
+
+.feedback-mini-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 13px;
+    color: #334155;
+    font-weight: 600;
+}
+
+/* Difficulty & Status Badges */
+
+.difficulty-pill,
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.diff-easy,
+.badge-excellent {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.diff-medium,
+.badge-good,
+.badge-primary {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.diff-hard,
+.badge-low {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-fair {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-neutral {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+/* Step 3: Report */
+
+.report-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.report-header-card {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 16px;
+    padding: 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.report-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.report-date {
+    color: #6c6c84;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.report-score-gauge {
+    width: 118px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.report-score-gauge span {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b4668;
+}
+
+.report-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.report-metric-card {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.metric-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #32314d;
+}
+
+.metric-bar-bg {
+    height: 10px;
+    background: #eef0f6;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.metric-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.report-questions-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    color: #202039;
+}
+
+.report-questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.report-question-card {
+    background: #ffffff;
+    border: 1px solid #e8e8ef;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rq-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.rq-number {
+    font-weight: 700;
+    color: #6848df;
+    font-size: 14px;
+}
+
+.rq-tags {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rq-score-pill {
+    font-size: 12px;
+    font-weight: 700;
+    background: #202039;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.rq-question {
+    font-weight: 600;
+    color: #202039;
+    font-size: 15px;
+}
+
+.rq-answer-box,
+.rq-feedback-box {
+    background: #f9fafb;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.rq-feedback-box {
+    background: #f5f3ff;
+}
+
+.rq-feedback-box strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #5b21b6;
+}
+
+.rq-subscores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 13px;
+    color: #5b5b76;
+    font-weight: 600;
+}
+
+.report-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.dashboard-content .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: #32314d;
+    border: 1px solid #d9d9e6;
+}
+
+.btn-primary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #6848df;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Dashboard & Reports enhancements */
+
+.report-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.report-meta {
+    color: #6c6c84;
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.report-card-score {
+    margin: 10px 0 14px;
+    color: #202039;
+}
+
+.recent-activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recent-activity-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    background: #faf9ff;
+    border: 1px solid #ece9f5;
+    border-radius: 10px;
+}
+
+.recent-activity-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.recent-activity-right a {
+    color: #6848df;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .live-interview-grid,
+    .setup-grid,
+    .report-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .report-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media print {
+    .sidebar,
+    .dashboard-topbar,
+    .chatbot,
+    .stepper,
+    .no-print {
+        display: none !important;
+    }
+}
+
+
+.dashboard-content .suggestion-chip {
+    margin-top: 6px;
+    background: #f3f0ff;
+    color: #5b3fd4;
+    border: 1px dashed #c4b5fd;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.dashboard-content .suggestion-chip:hover {
+    background: #ede9fe;
+}
+
+
+/* Mobile responsiveness polish */
+
+.live-voice-controls {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 750px) {
+    .sidebar button {
+        width: 100%;
+        padding: 10px 6px;
+        font-size: 11px;
+        margin-top: 12px;
+    }
+
+    .dashboard-topbar {
+        padding: 16px 18px;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .recent-activity-row {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mode-selector {
+        grid-template-columns: 1fr;
+    }
+
+    .stepper {
+        width: 100%;
+        justify-content: space-between;
+        padding: 8px 12px;
+        gap: 6px;
+    }
+
+    .step-item {
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .step-line {
+        width: 12px;
+        flex-shrink: 1;
+    }
+
+    .setup-card,
+    .question-answer-panel,
+    .report-header-card {
+        padding: 18px;
+    }
+
+    .answer-actions,
+    .rq-header,
+    .analysis-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-content .mic-toggle-btn,
+    .dashboard-content .submit-answer-btn,
+    .dashboard-content .next-question-btn {
+        justify-content: center;
+        width: 100%;
     }
 }
